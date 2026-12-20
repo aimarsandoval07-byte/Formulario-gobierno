@@ -62,8 +62,8 @@ function validarTelefono(valor) {
 }
 
 //funcion para validar que el checkbox esta marcado
-function validarCheck(casilla) {
-    return casilla.checked;
+function validarCheck(marcada) {
+  return marcada === true;
 }
 
 //Estos getElementById son los que cogen el valor de cada campo del formulario y los guardan en variables
