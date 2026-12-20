@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+.seccion1, .seccion2 {
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+h1{
+  color: #000000;
+  font-size: 14px;
+  margin: 0 0 10px 0;
+  padding: 0;
+}
+
+[class^="fila"] {
+  margin: 8px 0;
+}
+
+label {
+  display: inline-block;
+  width: 250px;
+  text-align: right;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.check {
+  display: block;
+  width: auto;
+  text-align: left;
+  font-weight: normal;
+  margin: 8px 0;
+}
+
+.negrita {
+  font-weight: bold;
+}
+
+.azul {
+  color: #1a6a9a;
+  font-weight: bold;
+}
+
+.info, .info1, .info2 {
+  background: #e9f2fb;
+  border: 1px solid #a9c6e8;
+  padding: 8px;
+  margin: 10px 0 10px 258px;
+}
+
+.texto-legal1, .texto-legal2 {
+  margin-left: 250px;
+}
+
+
+
+#aceptar {
+  background: #0b3d6e;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  float: right;
+}
